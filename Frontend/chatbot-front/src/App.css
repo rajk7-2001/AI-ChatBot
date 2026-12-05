@@ -1,0 +1,302 @@
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f8;
+}
+
+
+/* Main application layout */
+.app-container {
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+
+/* Sidebar */
+.sidebar {
+    width: 280px;
+    min-width: 280px;
+    background-color: #202123;
+    color: white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.sidebar h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+
+/* New chat button */
+.new-chat-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #343541;
+    color: white;
+    border: 1px solid #565869;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.new-chat-btn:hover {
+    background-color: #444654;
+}
+
+
+/* Conversation history */
+.conversation-list {
+    margin-top: 10px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.conversation-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.conversation-item:hover,
+.conversation-item.active {
+    background-color: #343541;
+}
+
+.conversation-item span {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.conversation-item button {
+    background: transparent;
+    color: #ff7777;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.conversation-item button:hover {
+    color: red;
+}
+
+.empty-history {
+    padding: 12px;
+    color: #a0a0a0;
+    font-size: 14px;
+}
+
+
+/* Main chat section */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: #f7f7f8;
+    min-width: 0;
+}
+
+
+/* Chat window */
+.chat-window {
+    flex: 1;
+    overflow-y: auto;
+    padding: 30px;
+}
+
+
+/* Welcome message */
+.welcome-message {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.welcome-message h1 {
+    font-size: 28px;
+    color: #343541;
+}
+
+
+/* Message bubbles */
+.message {
+    max-width: 750px;
+    padding: 15px;
+    margin: 15px auto;
+    border-radius: 10px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.message strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.message p {
+    white-space: pre-wrap;
+}
+
+
+/* User message */
+.message.user {
+    background-color: #e2e8f0;
+}
+
+
+/* AI message */
+.message.assistant {
+    background-color: white;
+}
+
+
+/* Loading message */
+.loading {
+    text-align: center;
+    padding: 15px;
+    color: #666;
+}
+
+
+/* Message input section */
+.message-input {
+    display: flex;
+    padding: 20px;
+    gap: 10px;
+    max-width: 850px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+/* Input field */
+.message-input input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.message-input input:focus {
+    border-color: #555;
+}
+
+
+/* Send button */
+.message-input button {
+    padding: 12px 25px;
+    background-color: #202123;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.message-input button:hover {
+    background-color: #343541;
+}
+
+.message-input button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+
+/* Error message */
+.error-message {
+    text-align: center;
+    color: red;
+    padding: 8px;
+}
+
+
+/* Responsive layout */
+@media (max-width: 768px) {
+
+    .sidebar {
+        width: 220px;
+        min-width: 220px;
+        padding: 12px;
+    }
+
+    .chat-window {
+        padding: 15px;
+    }
+
+    .message-input {
+        padding: 12px;
+    }
+
+    .welcome-message {
+        margin-top: 100px;
+    }
+
+    .welcome-message h1 {
+        font-size: 22px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .sidebar {
+        width: 150px;
+        min-width: 150px;
+        padding: 10px;
+    }
+
+    .sidebar h2 {
+        font-size: 16px;
+    }
+
+    .conversation-item {
+        padding: 8px;
+    }
+
+    .conversation-item button {
+        font-size: 10px;
+    }
+
+    .message {
+        padding: 12px;
+    }
+
+    .message-input {
+        gap: 5px;
+    }
+
+    .message-input input {
+        min-width: 0;
+        padding: 12px;
+    }
+
+    .message-input button {
+        padding: 10px;
+    }
+
+}
