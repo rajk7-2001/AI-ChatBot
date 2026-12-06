@@ -23,7 +23,6 @@ services:
   - type: web
     name: chatbot-frontend
     runtime: static
-    plan: free
     rootDir: Frontend/chatbot-front
     buildCommand: "npm install && npm run build"
     staticPublishPath: dist
