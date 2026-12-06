@@ -9,7 +9,7 @@ import {
     getConversations,
     getConversation,
     deleteConversation,
-} from "./services/api";
+} from "./services/Api";
 
 import "./App.css";
 

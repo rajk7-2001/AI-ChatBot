@@ -14,9 +14,9 @@ services:
       - key: DEBUG
         value: "False"
       - key: ALLOWED_HOSTS
-        value: "chatbot-backend.onrender.com"
+        value: "chatbot-backend-pdmu.onrender.com"
       - key: CORS_ALLOWED_ORIGINS
-        value: "https://chatbot-frontend.onrender.com"
+        value: "https://chatbot-frontend-pdmu.onrender.com"
       - key: PYTHON_VERSION
         value: "3.13.0"
 
@@ -28,7 +28,7 @@ services:
     staticPublishPath: dist
     envVars:
       - key: VITE_API_URL
-        value: "https://chatbot-backend.onrender.com"
+        value: "https://chatbot-backend-pdmu.onrender.com"
       - key: NODE_VERSION
         value: "22.20.0"
     routes:
