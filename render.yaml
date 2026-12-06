@@ -29,6 +29,8 @@ services:
     envVars:
       - key: VITE_API_URL
         value: "https://chatbot-backend.onrender.com"
+      - key: NODE_VERSION
+        value: "22.20.0"
     routes:
       - type: rewrite
         source: /*
